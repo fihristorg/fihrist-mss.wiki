@@ -1,1 +1,1 @@
-Placeholder for instructions on how to catalogue dates consistently across all the collections
+TODO: Add rules for dates here
