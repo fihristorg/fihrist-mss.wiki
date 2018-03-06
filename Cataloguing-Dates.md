@@ -21,7 +21,15 @@
 * If you want to include attributes specifying the dates in a calendar other than Gregorian, use `notBefore-custom`, `notAfter-custom`, `from-custom` and `to-custom`, but you must also include a `datingMethod` attribute indicating the calendar those dates are expressed in (even if it is the same as the `calendar` attribute.)
 
 ## Examples
-* Good: ```<origDate calendar="#Hijri-qamari" notBefore="1272" notAfter="1273">671 H</origDate>```
-* Bad: ```<origDate calendar="#Gregorian" notBefore="1272" notAfter="1273">671 H</origDate>```
-* Good: ```<origin>No date</origin>```
-* Bad: ```<origin><origDate calendar="#Hijri-qamari">No date</origDate></origin>```
+```
+Bad:  <origDate when="575">19th Ramadan 575</origDate>
+Good: <origDate when="1180-02-24" calendar="#Hijri-qamari">19th Ramadan 575</origDate>
+```
+```
+Bad:  <origDate calendar="#Gregorian" notBefore="1272" notAfter="1273">671 H</origDate>
+Good: <origDate calendar="#Hijri-qamari" notBefore="1272" notAfter="1273">671 H</origDate>
+```
+```
+Bad:  <origin><origDate calendar="#Hijri-qamari">No date</origDate></origin>
+Good: <origin>No date</origin>
+```
