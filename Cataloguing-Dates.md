@@ -9,9 +9,9 @@
 * If there is a gap between phases of creation (e.g. the text is 13th century then illustrations were added in the 15th) then use two `origDate` elements.
 
 ## Don't
-* Do not mark up a statement that no date is known with `origDate` tags. Just include a statement to that effect within the `origin` element.
+* Do not mark up the fact that no date is known with `origDate` tags. Just include a statement to that effect within the `origin` element.
 * Do not set the `calendar` attribute according to the date expressed in the other attributes. These must always be Gregorian dates in order for the web site to index dates consistently for all manuscripts in the collections but the calendar should not be set to "#Gregorian" unless that is how the date described in the contents is expressed. 
-* Do not use something like "Gregorian" for the content (if that is the placeholder in a template delete it). Ensure that they all contain text which fully describes the dates such that, if the XML tags were stripped out, it would still make sense as a piece of text (e.g. "1043 H, 1633-1634 CE")
+* Do not use something like "Gregorian" for the content (if that is the placeholder in a template delete it). Ensure that all `origDate` or `date` elements contain content which fully describes the dates such that, if the XML tags were stripped out, it would still make sense to a reader (e.g. "1043 H, 1633-1634 CE")
 * Do not combine the `when` attribute with `notBefore`, `notAfter`, `from`, and `to`.
 * Do not use attributes such as `atLeast`, `atMost`, `min`, or `max`. These are valid, but the date-specific ones are better.
 * Do not use the `period` attribute to record the calendar. It is for a named period of time (e.g. the reign of a monarch or a war.)
