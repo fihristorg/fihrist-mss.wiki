@@ -18,7 +18,7 @@
 
 ## Optionally
 * Use the `cert` attribute to record the degree of certainty of the date (the value should be one of: "low", "medium", "high", or "unknown).
-* Use the `period` attribute, but this is not for the calendar, its value should be a named period of time (e.g. the reign of a monarch or a war.)
+* Use the `period` attribute, but this is not for the calendar. Instead its value should be a named period of time (such as the reign of a monarch or a war.)
 
 ## Examples
 ```
