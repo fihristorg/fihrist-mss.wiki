@@ -1,8 +1,8 @@
 ## Do
-* Use `origDate` for dates of origin in the `origin` section. Use `date` elsewhere, for example in titles, names of people, etc.
+* **Use `origDate` for dates of origin in the `origin` section.** Use `date` elsewhere, for example in titles, names of people, etc.
 * Ensure that the contents (the text inside the tags) fully describes the date (e.g. include an indication of the calendar, such as by appending "CE" or "H"). This is what will be displayed on the web site. But it is not machine-readable, so you should also add attributes as described below, so that the date can be indexed.
-* Set the `calendar` attribute according to which calendar the contents expresses the date in (e.g. "#Hijri-qamari" if the date is described in the Islamic lunar calendar). If the contents contains the date in two calendars, use the first, or consider splitting into two separate `origDate` elements.
-* If a specific day, month or year is known, add a `when` attribute using the W3C date format (e.g. "1492", "1311-12", "1415-10-25") in the Gregorian calendar.
+* Set the `calendar` attribute according to how the contents expresses the date (e.g. "#Hijri-qamari" if the date is described in the Islamic lunar calendar). If the contents contains the date in two calendars, use the first, or consider splitting into two separate `origDate` elements.
+* If a specific day, month or year is known, add a `when` attribute using the W3C date format (e.g. "1492", "1311-12", "1415-10-25") **in the Gregorian calendar**.
 * If there is a range within which the manuscript (or part) originated, use `notBefore` and `notAfter` attributes, again with values that are W3C format dates in the Gregorian calendar. Also use those if the date is known to be a single year in one calendar, but that stretches across two years when converted.
 * If only a beginning of a date range is known, use `notBefore` on its own. Likewise, if only a latest possible date for the origin of the manuscript (or part) is known, use `notAfter` on its own. 
 * If a date range is between two specific known dates, use `from` and `to` attributes.
