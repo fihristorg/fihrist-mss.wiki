@@ -1,5 +1,5 @@
 ## Do
-* Use `origDate` for dates of origin in the `origin` section. Use `date` elsewhere, for example in titles, names of people, etc. The rules for adding attributes are the same.
+* Use `origDate` for dates of origin in the `origin` section. Use `date` elsewhere, for example in titles, names of people, etc.
 * Ensure that the contents (the text inside the tags) fully describes the date to users (e.g. include an indication of the calendar, such as by appending "CE" or "H"). This is what will be displayed on the web site. But it is not machine-readable, so you should also add attributes as described below, so that the date can be indexed.
 * Set the `calendar` attribute according to which calendar the contents expresses the date in (e.g. "#Hijri-qamari" if the date is described in the Islamic lunar calendar). If the contents contains the date in two calendars, use the first, or consider splitting into two separate `origDate` elements.
 * If a specific day, month or year is known, add a `when` attribute using the W3C date format (e.g. "1492", "1311-12", "1415-10-25") in the Gregorian calendar.
