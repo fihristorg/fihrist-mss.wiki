@@ -23,7 +23,8 @@
 ## Examples
 ```
 Bad:  <origDate when="575" calendar="#Hijri-qamari">19th Ramadan 575</origDate>
-Good: <origDate when="1180-02-24" calendar="#Hijri-qamari">19th Ramadan 575</origDate>
+Better: <origDate when="1180" calendar="#Hijri-qamari">19th Ramadan 575</origDate>
+Best: <origDate when="1180-02-24" calendar="#Hijri-qamari">19th Ramadan 575</origDate>
 ```
 
 ```
