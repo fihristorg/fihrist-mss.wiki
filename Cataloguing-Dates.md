@@ -1,8 +1,8 @@
 ## Do
 * Use `origDate` for dates of origin in the `origin` section. Use `date` elsewhere, for example in titles, names of people, etc. The rules for adding attributes are the same.
 * Ensure that the text fully describes the date for display to users (e.g. include an indication of the calendar, such as by appending "CE" or "H"). This is what will be displayed on the web site. But it is not machine-readable, so you should also add attributes as described below, so the date can be indexed.
-* Set the `calendar` attribute according to which calendar the text expresses the date in (e.g. "#Hijri-qamari" if the date is given in the Islamic lunar calendar). If the text contains the date in two calendars, use the first, or consider splitting into two separate `origDate` elements.
-* If a specific day, month or year is known, add a `when` attribute using the W3C date format (e.g. '1492', '1311-12', '1415-10-25') in the Gregorian calendar. If the date described by the text is in the Hijri-qamari calendar, convert that into the Gregorian date for use in the `when` attribute.
+* Set the `calendar` attribute according to which calendar the text of the element expresses the date in (e.g. "#Hijri-qamari" if the date is given in the Islamic lunar calendar). If the text contains the date in two calendars, use the first, or consider splitting into two separate `origDate` elements.
+* If a specific day, month or year is known, add a `when` attribute using the W3C date format (e.g. "1492", "1311-12", "1415-10-25") in the Gregorian calendar. If the date described by the text is in the Hijri-qamari calendar, convert that into the Gregorian date for use in the `when` attribute.
 * If there is a range within which the manuscript (or part) originated, use `notBefore` and `notAfter` attributes, again with values that are W3C format dates in the Gregorian calendar. Also use those if the date is known to be a single year in one calendar, but that stretches across two years when converted into the Gregorian calendar.
 * If only a beginning of a date range is known, use `notBefore` on its own. Likewise, if only a latest possible date for the origin of the manuscript (or part) is known, use `notAfter` on its own. 
 * If there are known specific dates for the beginning and end of production, use `from` and `to` attributes.
@@ -17,7 +17,7 @@
 * Do not use the `period` attribute to record the calendar. It is for a named period of time (e.g. the reign of a monarch or a war.)
 
 ## Optionally
-* Use the `cert` attribute to record the degree of certainty of the date (the value should be one of: 'low', 'medium', 'high', or 'unknown').
+* Use the `cert` attribute to record the degree of certainty of the date (the value should be one of: "low", "medium", "high", or "unknown).
 
 ## Examples
 ```
