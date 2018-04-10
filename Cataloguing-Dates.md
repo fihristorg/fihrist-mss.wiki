@@ -19,7 +19,6 @@
 
 ## Optionally
 * Use the `cert` attribute to record the degree of certainty of the date (the value should be one of: 'low', 'medium', 'high', or 'unknown').
-* If you want to include attributes specifying the dates in a calendar other than Gregorian, use `notBefore-custom`, `notAfter-custom`, `from-custom` and `to-custom`, but you must also include a `datingMethod` attribute indicating the calendar those dates are expressed in (even if it is the same as the `calendar` attribute.)
 
 ## Examples
 ```
