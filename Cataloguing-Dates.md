@@ -10,12 +10,12 @@
 * If there is a gap between phases of creation (e.g. the text was created in the 13th century then illustrations added in the 15th century) then create two `origDate` elements.
 
 ## Don't
+* Do not mark up a statement that no date is known with `origDate` tags. Just include that as text within the `origin` element.
 * Do not set the `calendar` attribute according to the date expressed in the other attributes. These must always be Gregorian dates in order for the web site to index dates consistently for all manuscripts in the collections but the calendar should not be set to "#Gregorian" unless that is how the date described in the text is expressed. 
 * Do not use something like "Gregorian" for the text (or delete such labels if they are what is present in a template). Ensure that they all contain text which fully describes the dates such that, if the XML tags were stripped out, it would still make sense as a piece of text (e.g. "1043 H, 1633-1634 CE")
-* Do not combine the `when` attribute with `notBefore`, `notAfter`, `from`, and `to`. If say a specific year is known, and then a date range for additions, explain that as a sentence, tagged up with multiple `origDate` elements.
-* Do not mark up a statement that no date is known with `origDate` tags. Just include that as text within the `origin` element.
-* Do not use attributes such as `atLeast`, `atMost`, `min`, or `max` - these are valid, but it is better to use the date-specific equivalents `notBefore`, `notAfter`, `from`, and `to` instead.
-* Do not use the `period` attribute to record the calendar. It is for a named period of time (possibly the reign of a monarch or a war?)
+* Do not combine the `when` attribute with `notBefore`, `notAfter`, `from`, and `to`.
+* Do not use attributes such as `atLeast`, `atMost`, `min`, or `max`. These are valid, but the date-specific ones are better.
+* Do not use the `period` attribute to record the calendar. It is for a named period of time (e.g. the reign of a monarch or a war.)
 
 ## Optionally
 * Use the `cert` attribute to record the degree of certainty of the date (the value should be one of: 'low', 'medium', 'high', or 'unknown').
