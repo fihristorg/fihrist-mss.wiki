@@ -1,4 +1,5 @@
 ## Do
+* Use `origDate` for dates of origin, rather than `date`, in the `origin` section.
 * Mark up any text that describes a date with `origDate` tags (or `date` if it isn't a date of origin of a manuscript of part of a manuscript.)
 * Ensure that the text fully describes the date for display to users (e.g. include an indication of the calendar, such as by appending "CE" or "H"). This is what will be displayed on the web site. But it is not machine-readable, so you should also add attributes to the `origDate` element as described below, which will be used to index the manuscript so people can find it by its century (or centuries) of origin.
 * Set the `calendar` attribute according to which calendar the text expresses the date in (e.g. '#Gregorian', '#Hijri-qamari'). If the text contains the date in two calendars, use the first, or consider splitting into two separate `origDate` elements.
