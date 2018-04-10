@@ -5,8 +5,8 @@
 * If a specific day, month or year is known, add a `when` attribute using the W3C date format (e.g. "1492", "1311-12", "1415-10-25") in the Gregorian calendar.
 * If there is a range within which the manuscript (or part) originated, use `notBefore` and `notAfter` attributes, again with values that are W3C format dates in the Gregorian calendar. Also use those if the date is known to be a single year in one calendar, but that stretches across two years when converted.
 * If only a beginning of a date range is known, use `notBefore` on its own. Likewise, if only a latest possible date for the origin of the manuscript (or part) is known, use `notAfter` on its own. 
-* If there are known specific dates for the beginning and end of production, use `from` and `to` attributes.
-* If there is a gap between phases of creation (e.g. the text was created in the 13th century then illustrations added in the 15th century) then create two `origDate` elements.
+* If a date range is between two specific known dates, use `from` and `to` attributes.
+* If there is a gap between phases of creation (e.g. the text is 13th century then illustrations were added in the 15th) then create two `origDate` elements.
 
 ## Don't
 * Do not mark up a statement that no date is known with `origDate` tags. Just include that as text within the `origin` element.
