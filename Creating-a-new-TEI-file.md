@@ -33,4 +33,4 @@ Examples:
 ```
 The first example is the second `msItem` in MS_Marsh_538.xml.
 
-The second example is the fourth child `msItems within the first `msItem` in the first `msPart` in WMS_Arabic_420.xml
+The second example is the fourth child `msItem` within the first `msItem` in the first `msPart` in WMS_Arabic_420.xml
