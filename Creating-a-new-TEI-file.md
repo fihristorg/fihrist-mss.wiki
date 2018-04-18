@@ -24,7 +24,7 @@ The _UNIQUENUMBER_ must be replaced with a number which is unique across the ent
 There is no set plan for ensuring two manuscripts aren't created with the same identifier (maybe a shared Google sheet to keep track of them, or each institution picking a sufficiently-high starting number to ensure they never clash?)
 
 ## Work Identifiers
-Each `msItem` element should be given an `xml:id` attribute. The value should be the filename (without the _.xml_) followed by _-itemX_ (or _-itemX-itemY_ for msItems nested inside another msItem, or _itemX-itemY-itemZ_ when triply-nested, etc.) In multi-part manuscripts, the part number should also be included.
+Each `msItem` element should be given an `xml:id` attribute. The value should be the filename (without the _.xml_) followed by _-itemX_ (or _-itemX-itemY_ for an `msItem` nested inside another `msItem`, or _itemX-itemY-itemZ_ when triply-nested, etc.) In multi-part manuscripts, the part number should also be included.
 
 Examples:
 ```
