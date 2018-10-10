@@ -19,18 +19,16 @@ The fourth line is usually the opening tag of the root element, which should loo
 ```
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="manuscript_UNIQUENUMBER">
 ```
-The _UNIQUENUMBER_ must be replaced with a number which is unique across the entire Fihrist collections. That is needed because the `xml:id` attribute is what gives manuscripts persistent URLs on the new web site, instead of the transitory hashes the old web site used to generate.
+The _UNIQUENUMBER_ must be replaced with a number which is unique across all the Fihrist collections. That is needed because the `xml:id` attribute is what gives manuscripts persistent URLs on the new web site, instead of the transitory hashes the old web site used to generate.
 
-There is no set plan for ensuring two manuscripts aren't created with the same identifier (maybe a shared Google sheet to keep track of them, or each institution picking a sufficiently-high starting number to ensure they never clash?)
+Batches of unique numbers are allocated to institutions by Yasmin Faghihi. Email her direct or ask on the Fihrist mailing list. 
 
 ## Work Identifiers
-Each `msItem` element should be given an `xml:id` attribute. The value should be the filename (without the _.xml_) followed by _-itemX_ (or _-itemX-itemY_ for an `msItem` nested inside another `msItem`, or _itemX-itemY-itemZ_ when triply-nested, etc.) In multi-part manuscripts, the part number should also be included.
+It is not absolutely essential, but aach `msItem` element should be given an `xml:id` attribute. The value should be the filename (without the _.xml_) followed by _-itemX_ (or _-itemX-itemY_ for an `msItem` nested inside another `msItem`, or _itemX-itemY-itemZ_ when triply-nested, etc.) In multi-part manuscripts, the part number should also be included.
 
 Examples:
 ```
 <msItem xml:id="MS_Marsh_538-item2">
 <msItem xml:id="WMS_Arabic_420-part1-item1-item4">
 ```
-The first example is the second `msItem` in MS_Marsh_538.xml.
-
-The second example is the fourth child `msItem` within the first `msItem` in the first `msPart` in WMS_Arabic_420.xml
+The first example is the second `msItem` in MS_Marsh_538.xml. The second example is the fourth child `msItem` within the first `msItem` in the first `msPart` in WMS_Arabic_420.xml
