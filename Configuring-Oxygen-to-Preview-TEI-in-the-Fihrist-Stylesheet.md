@@ -16,4 +16,4 @@
 
 You will now be able preview the TEI document you have open by selecting **Document > Transformation > Apply Transformation Scenario(s)**, or pressing Ctrl+Shift+T, or clicking a red play icon in a white circle in one of the toolbars. It will open in your default web browser.
 
-For each different TEI file you open, you will have to select which transformation to apply when previewing (it will be one of the options presented in a list, named whatever name you chose in step 6) but each subsequent preview of the same file will simply open it in your web browser.
+For each different TEI file you open, you will have to select which transformation to apply when previewing (it will be one of the options presented in a list, named whatever name you chose in step 6). Select it and click the **Apply associated** button. Then each subsequent preview of the same file will simply open it in your web browser.
