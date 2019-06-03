@@ -27,7 +27,7 @@ Note, if you want to commit new files before they are ready to be published on t
 ```
 <TEI xmlns="http://www.tei-c.org/ns/1.0"><!-- xml:id="manuscript_123456"-->
 ```
-Just remember to change it back when you do wish it to be published:
+Just remember to change it back when you do wish it to be published, e.g.:
 ```
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="manuscript_123456">
 ```
