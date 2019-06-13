@@ -3,7 +3,7 @@
 3. Open any XML file inside the _collections_ subfolder.
 4. Go to **Document > Transformation > Configure Transformation Scenario(s)**.
 5. Click **New** and select **XML transformation with XSLT**.
-6. Give it a Name of your choosing (e.g. Preview Fihrist).
+6. Give it a **Name** of your choosing (e.g. "Preview Fihrist").
 7. Click the folder icon next to the **XSL URL** field.
 8. Navigate to _processing_ subfolder of _fihrist_mss_, select _previewManuscript.xsl_, and click **Open**.
 9. Select _Saxon-PE 9.x.x.x_ in the **Transformer** drop-down.
