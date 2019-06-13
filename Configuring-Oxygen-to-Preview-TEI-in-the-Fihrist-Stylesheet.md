@@ -1,6 +1,6 @@
 1. Run Oxygen XML editor. These instructions should work with version 19 or higher, possibly some earlier versions.
-2. If you haven't already, go to **Project > New Project** and create a project in _fihrist-mss_ folder.
-3. Open any XML file inside _collections_.
+2. If you haven't already, go to **Project > New Project** and create a project in the _fihrist-mss_ folder.
+3. Open any XML file inside the _collections_ subfolder.
 4. Go to **Document > Transformation > Configure Transformation Scenario(s)**.
 5. Click **New** and select **XML transformation with XSLT**.
 6. Give it a Name of your choosing (e.g. Preview Fihrist).
