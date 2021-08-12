@@ -47,9 +47,13 @@ The first example is the second `msItem` in MS_Marsh_538.xml. The second example
 
 The `xml:id` attribute of an `msItem` element is only for referring to the instance of a work inside the same TEI record. The "work_UNIQUENUMBER" IDs that suffix the URLs of work-pages in the Fihrist web site identify the works as an intellectual entity. These are assigned to abstract work in the authority files, which only the central Fihrist editor should modify. When cataloguing the instance of a work in a manuscript, first check if the same work in another manuscript is already on the Fihrist web site. If so, copy its "work_UNIQUENUMBER" into the `key` attribute of the `title` child element(s) of the `msItem`. Otherwise, create a blank key attribute (`key=""`). After you've committed and pushed your record, an unique ID will be generated, and the Fihrist editor will review it (to ensure it is indeed a unique work) and plug the new ID into the key attributes in your record.
 
+Not all works need keys. If, for example, you are cataloguing a book of one hundred very short poems, you can choose to only add a `key` attribute to the `title` of the `msItem` for the whole poetry collection, and not the `title` of each child `msItem`. In that case, only one authority entry will be created.
+
 ## Person Keys
 
 These work the same as work keys, except the `key` attribute should be created in `author` or `editor` (or, in contexts other than the originators of works, `persName`) elements. And, as well as searching the Fihrist web site for the person's name, also search (VIAF)[https://viaf.org/]. If you find them in VIAF, you can plug the VIAF ID into the `key` attribute, prefixed by "person_" (e.g. for the poet (Saʻdī)[https://viaf.org/viaf/100206721/], use `key="person_100206721"`).
+
+Not all persons need keys. If, for example, you are recording a given-name mentioned in a text, which is not and can never be further identified, you can choose not to add a `key` attribute to the `persName`. In that case, no authority entry will be created for that name.
 
 ## Subject Keys
 
