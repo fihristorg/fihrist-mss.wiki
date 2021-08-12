@@ -60,7 +60,7 @@ Not all works need keys. If, for example, you are cataloguing a book of one hund
 
 ## Person keys
 
-These work the same as work keys, except the `key` attribute should be created in `author` or `editor` (or, in contexts other than the originators of works, `persName`) elements. And, as well as searching the Fihrist web site for the person's name, also search (VIAF)[https://viaf.org/]. If you find them in VIAF, you can plug the VIAF ID into the `key` attribute, prefixed by "person_" (e.g. for the poet (Saʻdī)[https://viaf.org/viaf/100206721/], use `key="person_100206721"`).
+These work the same as work keys, except the `key` attribute should be created in `author` or `editor` (or, in contexts other than the originators of works, `persName`) elements. And, as well as [searching the Fihrist web site](https://www.fihrist.org.uk/?f%5Btype%5D%5B%5D=person) for the person's name, also search [VIAF](https://viaf.org/). If you find them in VIAF, you can plug the VIAF ID into the `key` attribute, prefixed by "person_" (e.g. for the poet [Saʻdī](https://viaf.org/viaf/100206721/), use `key="person_100206721"`). Try alternative versions of their name, or different transliterations.
 
 Not all persons need keys. If, for example, you are recording a given-name mentioned in a text, which is not and can never be further identified, you can choose not to add a `key` attribute to the `persName`. In that case, no authority entry will be created for that name.
 
@@ -68,4 +68,4 @@ Not all persons need keys. If, for example, you are recording a given-name menti
 
 ## Subject keys
 
-These work the same as work and person keys, except you can use any subject in the (Library of Congress Subject Headings classification)[https://id.loc.gov/authorities/subjects.html]. Search there and plug the LCSH ID into the `key` attribute, prefixed by "subject_" (e.g. for the topic of (cheese-making)[https://id.loc.gov/authorities/subjects/sh99005888.html], use `subject_sh99005888`).
+These work the same as work and person keys, except you must use subjects in the [Library of Congress Subject Headings](https://id.loc.gov/authorities/subjects.html) classification. Search there and plug the LCSH ID into the `key` attribute, prefixed by "subject_" (e.g. for the topic of (cheese-making)[https://id.loc.gov/authorities/subjects/sh99005888.html], use `subject_sh99005888`).
