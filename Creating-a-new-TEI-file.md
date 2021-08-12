@@ -68,4 +68,4 @@ Not all persons need keys. If, for example, you are recording a given-name menti
 
 ## Subject keys
 
-These work the same as work and person keys, except you must use subjects in the [Library of Congress Subject Headings](https://id.loc.gov/authorities/subjects.html) classification. Search there and plug the LCSH ID into the `key` attribute, prefixed by "subject_" (e.g. for the topic of (cheese-making)[https://id.loc.gov/authorities/subjects/sh99005888.html], use `subject_sh99005888`).
+These work the same as work and person keys, except you must use subjects in the [Library of Congress Subject Headings](https://id.loc.gov/authorities/subjects.html) classification. Search there and plug the LCSH ID into the `key` attribute, prefixed by "subject_" (e.g. for the topic of [cheese-making](https://id.loc.gov/authorities/subjects/sh99005888.html), use `subject_sh99005888`).
