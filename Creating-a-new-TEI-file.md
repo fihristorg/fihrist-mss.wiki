@@ -13,7 +13,8 @@ Using these in an XML-aware editor like Oxygen will mean errors will be highligh
 Ensure all files are validated before committing them to this repository.
 
 
-## Manuscript Identifiers
+
+## Manuscript identifiers
 
 The fourth line is usually the opening tag of the root element, which should look like this:
 ```
@@ -32,7 +33,9 @@ Just remember to change it back when you do wish it to be published, e.g.:
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="manuscript_123456">
 ```
 
-## Work Identifiers
+
+
+## msItem identifiers
 
 It is not absolutely essential, but each `msItem` element can be given an `xml:id` attribute. By convention, the value is the filename (without the _.xml_) followed by _-itemX_ (or _-itemX-itemY_ for an `msItem` nested inside another `msItem`, or _itemX-itemY-itemZ_ when triply-nested, etc.) In multi-part manuscripts, the part number should also be included.
 
@@ -43,18 +46,26 @@ Examples:
 ```
 The first example is the second `msItem` in MS_Marsh_538.xml. The second example is the fourth child `msItem` within the first `msItem` in the first `msPart` in WMS_Arabic_420.xml
 
-## Work Keys
 
-The `xml:id` attribute of an `msItem` element is only for referring to the instance of a work inside the same TEI record. The "work_UNIQUENUMBER" IDs that suffix the URLs of work-pages in the Fihrist web site identify the works as an intellectual entity. These are assigned to abstract work in the authority files, which only the central Fihrist editor should modify. When cataloguing the instance of a work in a manuscript, first check if the same work in another manuscript is already on the Fihrist web site. If so, copy its "work_UNIQUENUMBER" into the `key` attribute of the `title` child element(s) of the `msItem`. Otherwise, create a blank key attribute (`key=""`). After you've committed and pushed your record, an unique ID will be generated, and the Fihrist editor will review it (to ensure it is indeed a unique work) and plug the new ID into the key attributes in your record.
 
-Not all works need keys. If, for example, you are cataloguing a book of one hundred very short poems, you can choose to only add a `key` attribute to the `title` of the `msItem` for the whole poetry collection, and not the `title` of each child `msItem`. In that case, only one authority entry will be created.
+## Work keys
 
-## Person Keys
+The `xml:id` attribute of an `msItem` element is only for referencing the catalogued description of an instance of a work in one manuscript and its TEI record. The "work_UNIQUENUMBER" IDs that suffix the URLs of work-pages on the Fihrist web site identify works as an intellectual entities. These are assigned to abstract works in the authority files, which only the central Fihrist editor should modify. When cataloguing the instance of a work in a manuscript, first check whether the same work in another manuscript is already in Fihrist, by [searching on the web site](https://www.fihrist.org.uk/?f%5Btype%5D%5B%5D=work). Try alternative titles or transliterations. If you find a match, copy its "work_UNIQUENUMBER" into the `key` attribute of the `title` child element(s) of the `msItem` in your TEI record.
+
+If you cannot find a match, the work you are cataloguing is probably the first instance of it in any of the manuscripts in Fihrist. If so, create a blank key attribute (`key=""`) in the `title`. After you have committed and pushed your record, a new entry will be generated for the work, which will have its own unique "work_UNIQUENUMBER" ID. The Fihrist editor will review it (to ensure it is indeed a unique work) and plug the new ID into the key attribute(s) in your record.
+
+Not all works need keys. If, for example, you are cataloguing a book of one hundred short poems, you can choose to catalogue each poem as a child `msItem`, each with a title, but only add a `key` attribute to the `title` of the `msItem` for the whole poetry collection. In that case, only one authority entry will be created.
+
+
+
+## Person keys
 
 These work the same as work keys, except the `key` attribute should be created in `author` or `editor` (or, in contexts other than the originators of works, `persName`) elements. And, as well as searching the Fihrist web site for the person's name, also search (VIAF)[https://viaf.org/]. If you find them in VIAF, you can plug the VIAF ID into the `key` attribute, prefixed by "person_" (e.g. for the poet (Saʻdī)[https://viaf.org/viaf/100206721/], use `key="person_100206721"`).
 
 Not all persons need keys. If, for example, you are recording a given-name mentioned in a text, which is not and can never be further identified, you can choose not to add a `key` attribute to the `persName`. In that case, no authority entry will be created for that name.
 
-## Subject Keys
+
+
+## Subject keys
 
 These work the same as work and person keys, except you can use any subject in the (Library of Congress Subject Headings classification)[https://id.loc.gov/authorities/subjects.html]. Search there and plug the LCSH ID into the `key` attribute, prefixed by "subject_" (e.g. for the topic of (cheese-making)[https://id.loc.gov/authorities/subjects/sh99005888.html], use `subject_sh99005888`).
