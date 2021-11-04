@@ -1,4 +1,4 @@
-1. Run Oxygen XML editor. These instructions should work with version 19 or higher, possibly some earlier versions.
+1. Run Oxygen XML Editor. These instructions should work with version 19 or higher, possibly some earlier versions. It does not work for the simplified Oxygen XML Author.
 2. If you haven't already, go to **Project > New Project** and create a project in the _fihrist-mss_ folder.
 3. Open any XML file inside the _collections_ subfolder.
 4. Go to **Document > Transformation > Configure Transformation Scenario(s)**.
