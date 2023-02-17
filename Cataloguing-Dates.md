@@ -11,13 +11,14 @@
 * If there is a gap between phases of creation (e.g. the text is 13th century then illustrations were added in the 15th) then use two `origDate` elements.
 
 ## Don't
-* **Do not mark up the fact that no date is known with `origDate` tags.** Just include a statement to that effect within the `origin` element.
+* **Do not mark up the fact that no date is known with `origDate` tags.** If the manuscript is completely undatable, at least to any useful degree, include a statement to that effect within the `origin` element.
 * Do not set the `calendar` attribute according to the date expressed in the other attributes. These must always be Gregorian dates in order for the web site to index dates consistently for all manuscripts. The calendar should only be set to "#Gregorian" if that is how the date described in the contents is expressed. 
 * Do not use something like "Gregorian" for the content of an `origDate` or `date` element. If that is the placeholder in a template then replace it with something descriptive so that, if the XML tags were stripped out, it would still make sense to a reader (e.g. "1043 H, 1633-1634 CE")
 * Do not use attributes such as `atLeast`, `atMost`, `min`, or `max`. These are valid, but the date-specific ones are better.
 
 ## Optionally
-* Use the `cert` attribute to record the degree of certainty of the date (the value should be one of: "low", "medium", "high", or "unknown).
+* Use the `cert` attribute to record the degree of certainty of the date (the value should be one of: "low", "medium", "high", or "unknown".)
+* Use the `evidence` attribute to indicate the nature of the evidence supporting the reliability or accuracy of the date (the value should be one of: "internal", "external", or "conjecture".)
 * Use the `period` attribute, but this is not for the calendar. Instead its value should be a named period of time (such as the reign of a monarch or a war.)
 
 ## Examples
