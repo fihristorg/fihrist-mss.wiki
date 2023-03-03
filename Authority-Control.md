@@ -18,7 +18,7 @@ persons,
 works,
 subjects.
 These contain new system generated identifiers (@xml:id)s.
-For example: <person xml:id="person_f7927">.
+For example: `person xml:id="person_f7927"`.
 Each entry in the additions file also includes at least one comment (displayed in green), which contains the file path (relative path) to the TEI file where the person is recorded. 
 For example: <!-- ../collections/the%20university%20of%20manchester%2FPersian_MS_500.xml#Persian_MS_500%2Ditem1%2Ditem40 -->
 Click Ctrl+Enter (for Windows) to retrieve the TEI file in the XML editor (Oxygen).
