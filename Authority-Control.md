@@ -20,12 +20,12 @@ subjects.
 These contain new system generated identifiers (@xml:id)s.
 For example: `person xml:id="person_f7927"`.
 Each entry in the additions file also includes at least one comment (displayed in green), which contains the file path (relative path) to the TEI file where the person is recorded. 
-For example: <!-- ../collections/the%20university%20of%20manchester%2FPersian_MS_500.xml#Persian_MS_500%2Ditem1%2Ditem40 -->
+For example: `!-- ../collections/the%20university%20of%20manchester%2FPersian_MS_500.xml#Persian_MS_500%2Ditem1%2Ditem40 --`
 Click Ctrl+Enter (for Windows) to retrieve the TEI file in the XML editor (Oxygen).
-The new identifier (For example: <person xml:id="person_f7927">) will be added manually as @key values (for the respective respective elements) in the TEI record.
-At the time of reviewing the additions file, the @key in the TEI record is likely to be empty: <persName key="">.
+The new identifier (For example: `person xml:id="person_f7927"`) will be added manually as @key values (for the respective respective elements) in the TEI record.
+At the time of reviewing the additions file, the @key in the TEI record is likely to be empty: `persName key=""`.
 Grab person_ID from the additions file and paste it into the empty @key in the TEI record file:
-<persName key="person_f7891"> or <author key="person_f7891">
+`persName key="person_f7891"` or `author key="person_f7891"`
 
 Make sure all encoded occurrences of the same person, regardless of the form of name contain the same @key value (i.e. corresponding to the xml:id). Using the search function, search the TEI record for a single component of the name to ensure no @key is left empty as this will create ambiguities!
 
