@@ -14,15 +14,19 @@ The additions files are effectively a queue of new entries awaiting editorial re
 
 ## Reviewing additions files
 There are currently three additions files: persons, works and subjects.
-These contain new system generated identifiers (@xml:id)s.
+These contain new system generated identifiers or identifiers imported from VIAF as (@xml:id)s.
 For example:
-*  `person xml:id="person_f7927"` for personal names
+*  `person xml:id="person_f7927"` or `person xml:id="person_120703673"` for personal names
 *  `bibl xml:id="work_22333"` for titles
 *  `item xml:id="subject_sh85062204"` for subject headings
 
-Each entry in the additions file also includes at least one comment (displayed in green), which contains the file path (relative path) to the TEI file where the person is recorded. 
+Entries in the additions files include at least one comment (displayed in green):
+The relative file path(s) to the TEI record(s) containing the relevant element . 
 For example:
 *  `!-- ../collections/the%20university%20of%20manchester%2FPersian_MS_500.xml#Persian_MS_500%2Ditem1%2Ditem40 --`
+Or comments suggesting possible duplication, for example: 
+* `!-- POSSIBLE DUPLICATE OF: persons_base.xml#person_f7891 --`
+* `!-- POSSIBLE DUPLICATE OF: works_base.xml#work_20170 --`
 
 
 
