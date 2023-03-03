@@ -14,8 +14,8 @@ The additions files are effectively a queue of new entries awaiting editorial re
 
 ## Reviewing additions files
 There are currently three additions files:
-persons
-works
+persons, 
+works,
 subjects.
 These contain new system generated identifiers (@xml:id)s.
 For example: <person xml:id="person_f7927">.
