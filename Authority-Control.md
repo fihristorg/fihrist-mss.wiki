@@ -59,10 +59,10 @@ Note:
 
 
 ## Deduplicating
-When a person or work is represented more than once in the respective base file or given a new identifier in the additions file, the entry must be deduplicated. For persons, give precedence to the entry, which contains a VIAF ID. If all duplicates contain local IDs (for example works), select the one represented in the largest number of records to be kept in the base file.
+When the same person or work is represented more than once in the respective base file or given a new identifier in the additions file, the entry must be deduplicated. For persons, give precedence to the entry, which contains a VIAF ID. If all duplicates contain local IDs (for example works), select the one represented in the largest number of records to be kept in the base file.
 Grab the duplicate entries and paste them in to the deletions file with an @sameAs denoting the ID number, which remains in the base file, for example:
 * `person xml:id="person_f7881" sameAs="persons_base.xml#person_f7872 `
-You can move any variants of the name (or title for `works`) to the base file. The relative path comments may also be moved to the base file.
+Transfer any additional variants of the name (or title for `works`) to the base file. The relative path comments may also be moved to the base file.
 Open the TEI record containing the @keys with the deleted IDs and overwrite these with the ID, which remains in the base file. 
 
   
