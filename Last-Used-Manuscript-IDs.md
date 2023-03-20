@@ -9,7 +9,7 @@ If you'd prefer to use another method of keeping track of the allocation of IDs 
 | arabic_commentaries_on_the_hippocratic_aphorisms_project.txt |  |
 | british_library.txt |  |
 | cambridge_university.txt |  |
-| eton_college_windsor.txt |  |
+| eton_college_windsor.txt | manuscript_18998  |
 | jesus_college_cambridge.txt |  |
 | kings_college_cambridge.txt |  |
 | new_college_oxford.txt |  |
