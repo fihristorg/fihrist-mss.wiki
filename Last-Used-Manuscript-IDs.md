@@ -15,7 +15,7 @@ If you'd prefer to use another method of keeping track of the allocation of IDs 
 | new_college_oxford.txt |  |
 | oxford_university_1.txt |  |
 | oxford_university_2.txt |  |
-| queens_college_cambridge.txt |  |
+| queens_college_cambridge.txt | manuscript_34156 |
 | royal_asiatic_society_of_great_britain_and_ireland.txt |  |
 | school_of_oriental_and_african_studies.txt |  |
 | st_antonys_college_oxford.txt |  |
