@@ -10,7 +10,7 @@ These can be copied and pasted verbatim and will not need updating when the sche
 
 Using these in an XML-aware editor like Oxygen will mean errors will be highlighted with red underlining as you work on the file.
 
-Ensure all files are validated before committing them to this repository.
+**Ensure all files are validated before committing them to this repository.**
 
 
 
@@ -71,3 +71,29 @@ Not all persons need keys. If, for example, you are recording a given-name menti
 ## Subject keys
 
 These are similar to work and person keys, except you must use subjects in the [Library of Congress Subject Headings](https://id.loc.gov/authorities/subjects.html) classification. Search there and paste the LCSH ID into the `key` attribute of the `term` element, prefixed by "subject_" (e.g. for the topic of [cheese-making](https://id.loc.gov/authorities/subjects/sh99005888.html), use `key="subject_sh99005888"`). Blank keys should not be used in `term` elements.
+
+
+
+## Online digital facsimiles
+If the manuscript being described has been wholly or partially digitized, and available online, you can add the following inside the `additional` section, after the `adminInfo`:
+```
+<surrogates>
+   <bibl type="digital-facsimile" subtype="____">
+       <ref target="___________">
+           <title>___________</title>
+       </ref>
+       <note>(___________)</note>
+   </bibl>
+</surrogates>
+```
+The `subtype` attribute should be either "full" or "partial". The `target` attribute should be the persistent URL of the digital surrogate. The `title` should be the name of that service (e.g. "Digital Bodleian", "Manchester Digital Collections", etc). The `note` should be either "full digital facsimile" or a description of the extent of a partial digitization (e.g. "miniature paintings only", "single sample image", etc.) If there are multiple digital surrogates at different URLs, add another `bibl` tag in the same `surrogates` element.
+
+
+
+## Further information
+
+The TEI schema has extensive documentation, which is available here:
+
+https://msdesc.github.io/consolidated-tei-schema/msdesc.html
+
+A lot of the examples are from western medieval manuscripts, but the principles should be similar. 
