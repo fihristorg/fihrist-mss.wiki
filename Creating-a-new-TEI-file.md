@@ -86,7 +86,7 @@ If the manuscript being described has been wholly or partially digitized, and av
    </bibl>
 </surrogates>
 ```
-The `subtype` attribute should be either "full" or "partial". The `target` attribute should be the persistent URL of the digital surrogate. The `title` should be the name of that service (e.g. "Digital Bodleian", "Manchester Digital Collections", etc). The `note` should be either "full digital facsimile" or a description of the extent of a partial digitization (e.g. "miniature paintings only", "single sample image", etc.) If there are multiple digital surrogates at different URLs, add another `bibl` tag in the same `surrogates` element.
+The `subtype` attribute should be either "full" or "partial". The `target` attribute should be the persistent URL of the digital surrogate. The `title` should be the name of the service hosting the image (e.g. "Digital Bodleian", "Manchester Digital Collections", etc). The `note` should be either "full digital facsimile" or a description of the extent of a partial digitization (e.g. "miniature paintings only", "single sample image", etc.) If there are multiple digital surrogates at different URLs, add more `bibl` tags in the same `surrogates` element.
 
 
 
