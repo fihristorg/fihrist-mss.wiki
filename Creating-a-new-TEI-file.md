@@ -92,8 +92,8 @@ The `subtype` attribute should be either "full" or "partial". The `target` attri
 
 ## Further information
 
-The TEI schema has extensive documentation, which is available here:
+The TEI schema has more detailed documentation, which is available here:
 
 https://msdesc.github.io/consolidated-tei-schema/msdesc.html
 
-A lot of the examples are from western medieval manuscripts, but the principles should be similar. 
+A lot of the code snippets are examples from western medieval manuscripts, but the principles should be similar. 
