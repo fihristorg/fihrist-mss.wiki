@@ -2,6 +2,8 @@ Each Fihrist member institution has been pre-allocated a list of [manuscript IDs
 
 If you wish, you can keep track of which manuscript IDs have already been used within your institution here, by editing this page whenever you create a new record (as soon as you assign an ID to it, even if you are not ready to commit and push the file yet.)
 
+_WARNING: resist the temptation to delete ids from the institutional allocation list - at least until the files are loaded into FIHRIST. Otherwise it is possible the deleted ids would be reallocated to someone else and duplicates could arise._
+
 If you'd prefer to use another method of keeping track of the allocation of IDs to cataloguers within your institution, make a note of it here instead (e.g. "In spreadsheet on SharePoint" or "On a sticky note on Fred's desk".)
 
 | Identifier Filename | Last Used ID |
