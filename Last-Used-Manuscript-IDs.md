@@ -30,6 +30,6 @@ If you'd prefer to use another method of keeping track of the allocation of IDs 
 
 How to find the highest manuscript id used in your institution. Here is a simple XQuery: 
 
-__declare namespace tei="http://www.tei-c.org/ns/1.0"; max(//tei:TEI/@xml:id[substring-after(.,'manuscript_')]/xs:int(substring-after(.,'manuscript_'))) __
+declare namespace tei="http://www.tei-c.org/ns/1.0"; max(//tei:TEI/@xml:id[substring-after(.,'manuscript_')]/xs:int(substring-after(.,'manuscript_')))
 
 One can run this XQuery in Oxygen using XPath/XQuery Builder (with any of the Saxon XQuery options) against a project that includes all of your files. If you do not have Oxygen, there is a free tool worth installing: BaseX. In BaseX one builds a database by pointing it at a folder of XML files, and one can then run XQuery expressions in an input box, very much as in Oxygen. (The entire process can be scripted in BaseX).
