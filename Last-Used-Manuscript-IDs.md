@@ -7,7 +7,7 @@ If you'd prefer to use another method of keeping track of the allocation of IDs 
 | Identifier Filename | Last Used ID |
 | --- | --- |
 | arabic_commentaries_on_the_hippocratic_aphorisms_project.txt |  |
-| british_library.txt |  |
+| british_library.txt | manuscript_32712 |
 | cambridge_university.txt | manuscript_11854 |
 | eton_college_windsor.txt | manuscript_18998  |
 | jesus_college_cambridge.txt |  |
@@ -27,3 +27,9 @@ If you'd prefer to use another method of keeping track of the allocation of IDs 
 | university_of_st_andrews.txt |  |
 | wadham_college_oxford.txt |  |
 | wellcome_trust.txt |  |
+
+How to find the highest manuscript id used in your institution. Here is a simple XQuery: 
+
+__declare namespace tei="http://www.tei-c.org/ns/1.0"; max(//tei:TEI/@xml:id[substring-after(.,'manuscript_')]/xs:int(substring-after(.,'manuscript_'))) __
+
+One can run this XQuery in Oxygen using XPath/XQuery Builder (with any of the Saxon XQuery options) against a project that includes all of your files. If you do not have Oxygen, there is a free tool worth installing: BaseX. In BaseX one builds a database by pointing it at a folder of XML files, and one can then run XQuery expressions in an input box, very much as in Oxygen. (The entire process can be scripted in BaseX).
