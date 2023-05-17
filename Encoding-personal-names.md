@@ -13,7 +13,7 @@ A new `@xml:id` will be generated if you add an empty `@key` to `<perName>` in t
 **For example:**
 `<persName role="fmo ato ins seal "key="">‘Alī Akbar al-Ḥusaynī</persName>` 
 
-## **Peoples names** encoded as `<persName>` **can occur in two instances**:
+**Peoples names** encoded as `<persName>` **can occur in two instances**:
 
 As part of a running text
 
