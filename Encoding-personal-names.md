@@ -1,4 +1,4 @@
-# Encoding personal names
+
 Personal names should always be encoded using `<persName>`.
 All personal names including fictional characters should carry a unique `@xml:id` in the name authority file.
  
