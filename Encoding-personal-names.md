@@ -1,5 +1,5 @@
 # Encoding personal names
-Personal names should always be encoded using `<perName>`.
+Personal names should always be encoded using `<persName>`.
 All personal names including fictional characters should carry a unique `@xml:id` in the name authority file.
  
 In each TEI manuscript record, the persons `@xml:id` is referred to using `@key`.
