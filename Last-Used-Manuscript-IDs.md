@@ -9,7 +9,7 @@ If you'd prefer to use another method of keeping track of the allocation of IDs 
 | Identifier Filename | Last Used ID |
 | --- | --- |
 | arabic_commentaries_on_the_hippocratic_aphorisms_project.txt |  |
-| british_library.txt | manuscript_32712 |
+| british_library.txt | manuscript_32717 |
 | cambridge_university.txt | manuscript_11854 |
 | eton_college_windsor.txt | manuscript_18998  |
 | jesus_college_cambridge.txt |  |
