@@ -46,7 +46,7 @@ Still, when making records for such documents, it is appropriate to use such ter
 
 <h2>ISO Codes</h2>
 
-While the three-letter language codes employed by the ISO are very comprehensive for modern languages, they are not so great for older ones. The code <b>chg</b> covers Chaghatay, but there is nothing for other pre-Chaghatay Eastern Turkic varieties, such as Qarakhanid or Kipchak. Accordingly, best practice in Fihrist (as recommended by ALA-LC) is to employ the code <b>tut</b> "other Turkic languages" for these two languages, but specify in prose within the record what variety of Eastern Turkic the language of the text specifically belongs to. Texts generally accepted as being "Khwarezmian Turkic" can reasonably be classes as <b>chg</b>, but be sure to mention that they are "pre-Classical" somewhere in the record.
+While the three-letter language codes employed by the ISO are very comprehensive for modern languages, they are not so great for older ones. The code <b>chg</b> covers Chaghatay, but there is nothing for other pre-Chaghatay Eastern Turkic varieties, such as Qarakhanid or Kipchak. Accordingly, best practice in Fihrist (as recommended by ALA-LC) is to employ the code <b>tut</b> "other Altaic languages" for these two languages, but specify in prose within the record what variety of Eastern Turkic the language of the text specifically belongs to. Texts generally accepted as being "Khwarezmian Turkic" can reasonably be classes as <b>chg</b>, but be sure to mention that they are "pre-Classical" somewhere in the record.
 
 <h1>Transcribing Eastern Turkic</h1>
 
