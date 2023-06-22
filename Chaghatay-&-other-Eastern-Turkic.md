@@ -8,7 +8,7 @@ Note that this distinction is a largely modern one; in many languages, there are
 
 <h2>Why "Eastern Turkic"?</h2>
 
-The term I use here "Eastern Turkic" may sound somewhat Orientalist at first, but the term actually seems to originate in the late Ottoman Empire. Since at least the emergence of their own literary Turkic in the late 12th early 13th c. CE, Anatolian Turks had separated the literary varieties of Turkic within the Islamic world into their own and an "other", variously termed <i>Ḳïpçaḳ dili</i> "the Kipchak language" or <i>deşt dili</i> "the steppe language" in some early records. Turks from elsewhere similarly recognised this distinction, though they prefered to call Anatolian varieties <i>Türkmän tili</i> "the Turkmen language" or <i>Ġuzzī</i> "Oghuz", and their own languages simply <i>Türkī</i>.
+The term I use here "Eastern Turkic" may sound somewhat Orientalist at first, but the term actually seems to originate in the late Ottoman Empire. Since at least the emergence of their own literary Turkic in the late 12th early 13th c. CE, Anatolian Turks had separated the literary varieties of Turkic within the Islamic world into their own and an "other", variously termed <i>Ḳïpçaḳ dili</i> "the Kipchak language" or <i>deşt dili</i> "the steppe language" in some early records. Turks from elsewhere similarly recognised this distinction, though they prefered to call Anatolian varieties <i>Türkmän tili</i> "the Turkmen language" or <i>G̣uzzī</i> "Oghuz", and their own languages simply <i>Türkī</i>.
 
 By the 19th c., however, the terms <i>Türkī-yi Ġarbī</i> "Western Turkic" and <i>Türkī-yi Şarḳī</i> "Eastern Turkic" had become commonplace amongst Ottoman scholars, and to a lesser extent amongs Jadidist Turkic-speakers from Central Asia. Since Eastern Turkic speakers themselves had until this time simply refered to their language as <i>Türkī</i>, the English translation of the late Ottoman term <i>Türkī-yi Şarḳī</i> seems the most unambiguous local nomenclature to set the different varieties of Central Asian (and Central Asian diasporic) Turkic apart from their Anatolian counterpart.
 
@@ -46,7 +46,7 @@ Still, when making records for such documents, it is appropriate to use such ter
 
 <h2>ISO Codes</h2>
 
-While the three-letter language codes employed by the ISO are very comprehensive for modern languages, they are not so great for older ones. The code <b>chg</b> covers Chaghatay, but there is nothing for other pre-Chaghatay Eastern Turkic varieties, such as Qarakhanid or Kipchak. Accordingly, best practice in Fihrist (as recommended by ALA-LC) is to employ the code <b>tut</b> "other Altaic languages" for these two languages, but specify in prose within the record what variety of Eastern Turkic the language of the text specifically belongs to. Texts generally accepted as being "Khwarezmian Turkic" can reasonably be classes as <b>chg</b>, but be sure to mention that they are "pre-Classical" somewhere in the record.
+While the three-letter language codes employed by the ISO are very comprehensive for modern languages, they are not so great for older ones. The code <b>chg</b> covers Chaghatay, but there is nothing for other pre-Chaghatay Eastern Turkic varieties, such as Qarakhanid or Kipchak. Accordingly, best practice in Fihrist (as recommended by ALA-LC) is to employ the code <b>tut</b> "other Turkic languages" for these two languages, but specify in prose within the record what variety of Eastern Turkic the language of the text specifically belongs to. Texts generally accepted as being "Khwarezmian Turkic" can reasonably be classes as <b>chg</b>, but be sure to mention that they are "pre-Classical" somewhere in the record.
 
 <h1>Transcribing Eastern Turkic</h1>
 
@@ -377,13 +377,10 @@ Chaghatay, like most Turkic languages, generally displays vowel and consonant ha
             <td></td> <td><b>front</b></td> <td><b>back</b></td>
         </tr>
         <tr>
-            <td rowspan="3"><b>unrounded</b></td> <td>ä</td> <td>a</td>
+            <td rowspan="2"><b>unrounded</b></td> <td>e</td> <td>a</td>
         </tr>
         <tr>
             <td>i</td> <td>ï</td>
-        </tr>
-<tr>
-            <td>e</td> <td></td>
         </tr>
         <tr>
             <td rowspan="2"><b>rounded</b></td> <td>ü</td> <td>u</td>
@@ -417,25 +414,28 @@ Since Turkic languages are heavily agglutinating (i.e. relying on a bevvy of suf
 <table>
     <tbody>
         <tr>
-            <td>X</td> <td>ï, i, u, ü</td> <td>-Xm</td> <td><i>it<b>im</b>, söz<b>üm</b>, pul<b>um</b>, yïl<b>ïm</b></i></td>
+            <td>shorthand</td> <td>variants</td> <td>example suffix (shorthand)</td> <td>example suffix (Arabic script)</td> <td>example words</td>
         </tr>
         <tr>
-            <td>I</td> <td>ï, i</td> <td>-IngIz</td> <td><i>it<b>ingiz</b>, söz<b>ingiz</b>, pul<b>ïngïz</b>, yïl<b>ïngïz</b></i></td>
+            <td>X</td> <td>ï, i, u, ü</td> <td>-Xm</td> <td>وم / یم</td> <td> ایتیم <i>it<b>im</b>,</i> سوزوم <i>söz<b>üm</b>,</i> پولوم <i>pul<b>um</b>,</i> ییلیم yïl<b>ïm</b></td>
         </tr>
         <tr>
-            <td>U</td> <td>u, ü</td> <td>-sUn</td> <td><i>kel<b>sün</b>, bar<b>sun</b>, qoy<b>sun</b>, kör<b>sün</b></i></td>
+            <td>I</td> <td>ï, i</td> <td>-IngIz</td> <td>ینگیز</td> <td>ایتینگیز <i>it<b>ingiz</b>,</i> سوزینگیز <i>söz<b>ingiz</b>,</i> پولینگیز <i>pul<b>ïngïz</b>,</i> ییلینگیز yïl<b>ïngïz</b></td>
         </tr>
         <tr>
-            <td>O</td> <td>o, ö</td> <td>-OQ</td> <td><i>men<b>ök</b>, čïn<b>oq</b></td>
+            <td>U</td> <td>u, ü</td> <td>-sUn</td> <td>سون</td> <td> کیلسون <i>kel<b>sün</b>,</i> بارسون <i>bar<b>sun</b>,</i> قویسون <i>qoy<b>sun</b>,</i> کورسون kör<b>sün</b></td>
         </tr>
         <tr>
-            <td>A</td> <td>a, ä</td> <td>-lAr</td> <td><i>it<b>lär</b>, söz<b>lär</b>, pul<b>lar</b>, yïl<b>lar</b></i></td>
+            <td>O</td> <td>o, ö</td> <td>-OQ</td> <td>وک / وق</td> <td> مینوک / مین اوک <i>men<b>ök</b>,</i> چینوق / چین اوق čïn<b>oq</b></td>
         </tr>
         <tr>
-            <td>G</td> <td>g, ġ</td> <td>-GA</td> <td><i>it<b>gä</b>, söz<b>gä</b>, pul<b>ġa</b>, yïl<b>ġa</b></i></td>
+            <td>A</td> <td>a, ä</td> <td>-lAr</td> <td>لار</td> <td>ایت‌لار <i>it<b>lär</b>,</i> سوز‌لار <i>söz<b>lär</b>,</i> پول‌لار <i>pul<b>lar</b>,</i> ییل‌لار yïl<b>lar</b></td>
         </tr>
         <tr>
-            <td>Q</td> <td>k, q</td> <td>-lIQ</td> <td><i>it<b>lik</b>, söz<b>lik</b>, pul<b>lïq</b>, yïl<b>lïq</b></i></td>
+            <td>G</td> <td>g, ġ</td> <td>-GA</td> <td>گا / غه</td> <td>ایت‌گا <i>it<b>gä</b>,</i> سوز‌گا <i>söz<b>gä</b>,</i> پول‌غه <i>pul<b>ġa</b>,</i> ییل‌غه yïl<b>ġa</b></td>
+        </tr>
+        <tr>
+            <td>Q</td> <td>k, q</td> <td>-lIQ</td> <td>لیق / لیک</td> <td> ایت‌لیک <i>it<b>lik</b></i>, سوز‌لیک <i>söz<b>lik</b></i>, پول‌لیق <i>pul<b>lïq</b></i>, ییل‌لیق <i>yïl<b>lïq</b></i></td>
         </tr>
     </tbody>
 </table>
