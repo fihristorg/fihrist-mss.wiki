@@ -377,10 +377,13 @@ Chaghatay, like most Turkic languages, generally displays vowel and consonant ha
             <td></td> <td><b>front</b></td> <td><b>back</b></td>
         </tr>
         <tr>
-            <td rowspan="2"><b>unrounded</b></td> <td>e</td> <td>a</td>
+            <td rowspan="3"><b>unrounded</b></td> <td>ä</td> <td>a</td>
         </tr>
         <tr>
             <td>i</td> <td>ï</td>
+        </tr>
+<tr>
+            <td>e</td> <td></td>
         </tr>
         <tr>
             <td rowspan="2"><b>rounded</b></td> <td>ü</td> <td>u</td>
