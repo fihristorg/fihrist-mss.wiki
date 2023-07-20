@@ -72,4 +72,58 @@ Open the TEI record containing the @keys with the deleted IDs and overwrite thes
 ## Disambiguating
 
 
+## People with multiple VIAF/LC entries
+
+Occasionally, you might come across a person entity with more than one authority entry in the Library of Congress database. Often, this duplication has been copied by VIAF, from which Fihrist generally derives its ID numbers for poeple. An example of this can be found here, where the person محمد بن علي سباهي زاده can be found under both [this VIAF entry](https://id.loc.gov/authorities/names/n2007227637.html) under the Arabic spelling of his name and [a separate VIAF entry](https://viaf.org/viaf/18164115083910052666/#Sipa%CC%82hi%CC%82za%CC%82de_Mehmed,_-1589) under the Turkish spelling. This seems to be replicating a mistake made by LC, which similarly has two entries, one for "[Sibāhī Zādah, Muḥammad ibn ʻAlī, -1589](https://id.loc.gov/authorities/names/n2007227637.html)" and another for "[Sipâhîzâde Mehmed, -1589](https://id.loc.gov/authorities/names/no2021151092.html)".
+
+Fihrist only uses IDs based on VIAF ID numbers for the sake of convenience. In fact, it doesn't really matter which ID the person entry in our authority files has as long as that ID is unique. Fihrist cataloguers faced with such a situation should therefore make a choice between the numbers of the two existing VIAF entries.
+
+If the person does not already exist in the [persons_base.xml](https://github.com/fihristorg/fihrist-mss/blob/master/authority/persons_base.xml) file, the choice is largely arbitrary; however, it may be a good idea to choose the number corresponding to the entry with the most information attached to it in VIAF, since this is the one most likely to be deleted if the two entries in VIAF and/or LC are ever merged.
+
+Even if only one of these IDs is used, we can (and should) still record the other VIAF and LC entries in the Fihrist authority entry so that users are aware that these are the same person. Whether the person already exists as an entry in Fihrist or you have chosen one of the VIAF IDs to create that entry yourself, you should also add links to the alternate VIAF & LC entries. To do this, simply add links to the pages for those entries as new `<item>` tags within `<list type="links">` under `<note type="links">` within the `<person>` tag. Additionally, it may be a good idea to mark these as something to the effect of "(alternate)" within the textContent of the `<title>` tags for those links. An example can be seen below with the links to the alternate entries indicated as comments.
+
+
+                <person xml:id="person_21607038" role="ant aut">
+                    <persName type="display">Sibāhī Zādah, Muḥammad ibn ʻAlī, d. 1589</persName>
+                    <persName type="variant">Sipāhīzādah</persName>
+                    <persName type="variant">Sipāhīzādah, Muḥammad ibn ʻAlī, d. 1589</persName>
+                    <persName type="variant">محمد بن علي سباهي زاده</persName>
+                    <note type="links">
+                        <list type="links">
+                            <item>
+                                <ref target="https://viaf.org/viaf/21607038/">
+                                    <title>VIAF</title>
+                                </ref>
+                            </item>
+                            <item>                                                           <!--ALTERNATE-->
+                                <ref target="https://viaf.org/viaf/18164115083910052666/">   <!--ALTERNATE-->
+                                    <title>VIAF (alternate)</title>                          <!--ALTERNATE-->
+                                </ref>                                                       <!--ALTERNATE-->
+                            </item>                                                          <!--ALTERNATE-->
+                            <item>
+                                <ref target="http://id.loc.gov/authorities/names/n2007227637.html">
+                                    <title>LC</title>
+                                </ref>
+                            </item>
+                            <item>                                                                    <!--ALTERNATE-->
+                                <ref target="https://id.loc.gov/authorities/names/no2021151092.html"> <!--ALTERNATE-->
+                                    <title>LC (alternate)</title>                                     <!--ALTERNATE-->
+                                </ref>                                                                <!--ALTERNATE-->
+                            </item>                                                                   <!--ALTERNATE-->
+                            <item>
+                                <ref target="http://www.isni.org/isni/0000000040362656">
+                                    <title>ISNI</title>
+                                </ref>
+                            </item>
+                        </list>
+                    </note>
+                    <!-- ../collections/cambridge%20university%2FOr_918.xml#Or_918%2Ditem1 -->
+                    <!-- ../collections/oxford%20university%2FMS_Bodl_Or_309.xml#MS_Bodl_Or_309%2Ditem1 -->
+                    <!-- ../collections/oxford%20university%2FMS_Bodl_Or_310.xml#MS_Bodl_Or_310%2Ditem1 -->
+                    <!-- ../collections/oxford%20university%2FMS_Marsh_596.xml#MS_Marsh_596%2Ditem1 -->
+                    <!-- ../collections/oxford%20university%2FMS_Pococke_302.xml#MS_Pococke_302%2Ditem1 -->
+                    <!-- ../collections/oxford%20university%2FMS_Turk_e_79.xml#MS_Turk_e_79%2Ditem1 -->
+                </person>
+
+
 
