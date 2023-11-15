@@ -34,7 +34,7 @@ Briefly, scholars divide the language of such documents into three more-or-less 
 
 Though you may prefer to add other descriptive language to your records, it is a good idea to mention these terms where applicable so that they can be found easily by people who know them. If you're not sure if one of these terms applies, feel free to ask Niko.
 
-Additionaly, it's good to know that many well-known texts from Central Asia are called either Khwarezmian or Kipchak by different scholars based on the mixed linguistic features they exhibit. If you have a manuscript with one of these texts, it's best to put a descriptive clause along the lines of "variously described as Kipchak or Khwarezmian Turkic" so that it appears when searching for either term.
+Additionally, it's good to know that many well-known texts from Central Asia are called either Khwarezmian or Kipchak by different scholars based on the mixed linguistic features they exhibit. If you have a manuscript with one of these texts, it's best to put a descriptive clause along the lines of "variously described as Kipchak or Khwarezmian Turkic" so that it appears when searching for either term.
 
 <h2>Eastern Turkic from 1450 to around 1900</h2>
 
