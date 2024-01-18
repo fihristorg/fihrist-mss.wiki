@@ -25,7 +25,7 @@ If you'd prefer to use another method of keeping track of the allocation of IDs 
 | trinity_college_dublin.txt |  |
 | trinity_hall_cambridge.txt |  |
 | university_of_birmingham.txt |  |
-| university_of_manchester.txt |manuscript_13822   |
+| university_of_manchester.txt |manuscript_26598  |
 | university_of_st_andrews.txt |  |
 | wadham_college_oxford.txt |  |
 | wellcome_trust.txt |  |
