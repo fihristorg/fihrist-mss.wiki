@@ -30,7 +30,7 @@ If you'd prefer to use another method of keeping track of the allocation of IDs 
 | wadham_college_oxford.txt |  |
 | wellcome_trust.txt |  |
 | wellcome_trust.txt |  |
-| the_university_of_tokyo| |manuscript
+| the_university_of_tokyo|manuscript_32951 |
 How to find the highest manuscript id used in your institution. Here is a simple XQuery: 
 
 declare namespace tei="http://www.tei-c.org/ns/1.0"; max(//tei:TEI/@xml:id[substring-after(.,'manuscript_')]/xs:int(substring-after(.,'manuscript_')))
