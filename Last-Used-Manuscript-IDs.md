@@ -12,7 +12,7 @@ If you'd prefer to use another method of keeping track of the allocation of IDs 
 | british_library.txt | manuscript_32899 |
 | cambridge_university.txt | manuscript_11856 |
 | eton_college_windsor.txt | manuscript_18998  |
-| jesus_college_cambridge.txt |  |
+| jesus_college_cambridge.txt | manuscript_19953 |
 | kings_college_cambridge.txt |  |
 | new_college_oxford.txt |  |
 | oxford_university_1.txt |  |
