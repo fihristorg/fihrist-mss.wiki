@@ -10,7 +10,7 @@ If you'd prefer to use another method of keeping track of the allocation of IDs 
 | --- | --- |
 | arabic_commentaries_on_the_hippocratic_aphorisms_project.txt |  |
 | british_library.txt | manuscript_32899 |
-| cambridge_university.txt | manuscript_12447 |
+| cambridge_university.txt | manuscript_12482 |
 | eton_college_windsor.txt | manuscript_18998  |
 | various_collections.txt | manuscript_19953 |
 | kings_college_cambridge.txt |  |
