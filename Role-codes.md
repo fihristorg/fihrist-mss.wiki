@@ -42,5 +42,5 @@ If multiple roles apply, then add them as a space-separated list (e.g. `role="ab
 | super-glossator | Y | Super-glossator (not a MARC code) |
 | trc | N | Transcriber |
 | trl | Y | Translator |
-
+| wit | N | Witness |
 This list is mostly taken from [MARC relator codes](https://www.loc.gov/marc/relators/relaterm.html), with a few additions for Fihrist. Please discuss any suggestions for additions on the Fihrist mailing list.
